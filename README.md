@@ -2,9 +2,6 @@
 
 > Agence de voyage temporel fictive de luxe — projet pédagogique M1/M2 Digital \& IA
 
-🌐 **URL déployée :** `https://v0-web-app-deployment-xi.vercel.app/`  
-📁 **Repository :** `\[VOTRE\_REPO\_GITHUB\_ICI]`
-
 \---
 
 ## 📖 Description
